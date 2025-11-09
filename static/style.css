@@ -1,0 +1,108 @@
+/* 🌈 General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #84fab0, #8fd3f4);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* 🧭 Container */
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 20px 40px;
+}
+
+/* 🏷 Heading */
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* ➕ Add Button */
+.add-btn {
+    display: inline-block;
+    margin: 10px 0;
+    background-color: #00b894;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #019875;
+}
+
+/* 🧾 Task List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f7f7f7;
+    margin: 8px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-info {
+    flex-grow: 1;
+}
+
+/* 🖊 Edit & Delete Buttons */
+.action-links a {
+    text-decoration: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-left: 5px;
+    font-size: 0.9em;
+}
+
+.edit {
+    background-color: #0984e3;
+}
+
+.delete {
+    background-color: #d63031;
+}
+
+.action-links a:hover {
+    opacity: 0.8;
+}
+
+/* 📋 Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px;
+    background-color: #00b894;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #019875;
+}
